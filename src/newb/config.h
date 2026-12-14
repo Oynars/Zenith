@@ -29,10 +29,11 @@
 
 /* Color correction */
 #define NL_TONEMAP_TYPE 4
-#define NL_GAMMA 1.15
-#define NL_EXPOSURE 1.1
-#define NL_SATURATION 1.2
-#define NL_TINT
+#define NL_GAMMA 1.05
+#define NL_EXPOSURE 1.15
+#define NL_SATURATION 1.15
+
+//#define NL_TINT
 #define NL_TINT_LOW  vec3(0.35,0.42,0.75)
 #define NL_TINT_HIGH vec3(1.3,0.85,0.65)
 
