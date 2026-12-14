@@ -40,7 +40,7 @@
 #define NL_SUNLIGHT_INTENSITY   3.5
 #define NL_TORCHLIGHT_INTENSITY 1.2
 #define NL_SHADOW_INTENSITY     0.6
-#define NL_MIN_LIGHTING_BOOST   2.0
+#define NL_MIN_LIGHTING_BOOST   2.6
 //#define NL_BLINKING_TORCH
 #define NL_CLOUD_SHADOW
 
@@ -50,7 +50,7 @@
 
 /* Sun/moon light color */
 #define NL_DAWN_SUN_COL vec3(1.0,0.48,0.22)
-#define NL_NOON_SUN_COL vec3(1.0,0.88,0.72)
+#define NL_NOON_SUN_COL vec3(1.0, 0.95, 0.88)
 #define NL_NIGHT_MOON_COL vec3(0.18,0.25,0.55)
 
 #define NL_DAWN_SUNLIGHT_COL NL_DAWN_SUN_COL
