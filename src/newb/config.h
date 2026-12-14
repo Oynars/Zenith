@@ -50,7 +50,7 @@
 
 /* Sun/moon light color */
 #define NL_DAWN_SUN_COL vec3(1.0,0.48,0.22)
-#define NL_NOON_SUN_COL vec3(1.0, 0.95, 0.88)
+#define NL_NOON_SUN_COL vec3(1.0, 1.0, 1.0)
 #define NL_NIGHT_MOON_COL vec3(0.18,0.25,0.55)
 
 #define NL_DAWN_SUNLIGHT_COL NL_DAWN_SUN_COL
